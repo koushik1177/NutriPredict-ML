@@ -1,0 +1,33 @@
+{
+  "sha256": "03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650",
+  "layers": [
+    {"kind": "conv", "stride": 2, "relu6": true, "kernel": [21037208, [32, 3, 3, 3]], "bias": [21084636, [32]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [187236, [1, 3, 3, 32]], "bias": [21084496, [32]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [21029004, [64, 1, 1, 32]], "bias": [21084228, [64]]},
+    {"kind": "depthwise", "stride": 2, "relu6": true, "kernel": [184920, [1, 3, 3, 64]], "bias": [21083960, [64]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [20996224, [128, 1, 1, 64]], "bias": [21083436, [128]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [180300, [1, 3, 3, 128]], "bias": [21082912, [128]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [20930676, [128, 1, 1, 128]], "bias": [21082388, [128]]},
+    {"kind": "depthwise", "stride": 2, "relu6": true, "kernel": [175680, [1, 3, 3, 128]], "bias": [21081864, [128]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [20799592, [256, 1, 1, 128]], "bias": [21080828, [256]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [166452, [1, 3, 3, 256]], "bias": [21079792, [256]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [20537436, [256, 1, 1, 256]], "bias": [21078756, [256]]},
+    {"kind": "depthwise", "stride": 2, "relu6": true, "kernel": [157224, [1, 3, 3, 256]], "bias": [21077720, [256]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [20013136, [512, 1, 1, 256]], "bias": [21075660, [512]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [138780, [1, 3, 3, 512]], "bias": [21073600, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [18964548, [512, 1, 1, 512]], "bias": [21071540, [512]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [120336, [1, 3, 3, 512]], "bias": [21069480, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [17915960, [512, 1, 1, 512]], "bias": [21067420, [512]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [101892, [1, 3, 3, 512]], "bias": [21065360, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [16867372, [512, 1, 1, 512]], "bias": [21063300, [512]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [83448, [1, 3, 3, 512]], "bias": [21061240, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [15818784, [512, 1, 1, 512]], "bias": [21059180, [512]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [65004, [1, 3, 3, 512]], "bias": [21057120, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [14770196, [512, 1, 1, 512]], "bias": [21055060, [512]]},
+    {"kind": "depthwise", "stride": 2, "relu6": true, "kernel": [46560, [1, 3, 3, 512]], "bias": [21053000, [512]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [12673032, [1024, 1, 1, 512]], "bias": [21048892, [1024]]},
+    {"kind": "depthwise", "stride": 1, "relu6": true, "kernel": [9684, [1, 3, 3, 1024]], "bias": [21044784, [1024]]},
+    {"kind": "conv", "stride": 1, "relu6": true, "kernel": [8478716, [1024, 1, 1, 1024]], "bias": [21040676, [1024]]},
+    {"kind": "conv", "stride": 1, "relu6": false, "kernel": [188400, [2024, 1, 1, 1024]], "bias": [1576, [2024]]}
+  ]
+}

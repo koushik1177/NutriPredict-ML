@@ -1,0 +1,4 @@
+Google AIY Food V1 (TensorFlow Lite), Google, released under Apache License 2.0.
+The original weights and embedded English labels are distributed unchanged.
+Model card: https://www.kaggle.com/models/google/aiy/tfLite/vision-classifier-food-v1/1
+SHA-256 (food_v1.tflite): 03dd6d9129501f97be00775d9e17b5d9ad13be730149352adb8f4ca953b7a650

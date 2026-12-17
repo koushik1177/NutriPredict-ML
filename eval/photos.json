@@ -1,0 +1,1018 @@
+[
+ {
+  "file": "burger_10.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 10,
+  "class": "burger",
+  "sha256": "49158d56768e79893bb758f4d54a120626fe244f884c7aeee3dd9db33c6f6e6c"
+ },
+ {
+  "file": "burger_13.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 13,
+  "class": "burger",
+  "sha256": "cfbb09d12ad3956cd7dc477acf4dae5d10cbe58c6f44f42a1a4f06512d50d43f"
+ },
+ {
+  "file": "burger_45.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 45,
+  "class": "burger",
+  "sha256": "debff3dc6b555db0870cfe20de55d09037436ab6100520db43ac0881a5759b3f"
+ },
+ {
+  "file": "burger_56.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 56,
+  "class": "burger",
+  "sha256": "7a968a0208a482abf868853dfabe468a560a6d05b7e03020969904069f4b4972"
+ },
+ {
+  "file": "butter_naan_26.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 26,
+  "class": "butter_naan",
+  "sha256": "a9b384fea858ed4fa09298584aa5a72ab44467c612a410d936b54c1363e9f25f"
+ },
+ {
+  "file": "butter_naan_4.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 4,
+  "class": "butter_naan",
+  "sha256": "d3c3b747e74fa8d2bd07052e0fbf1d51b111eca3f5faf7c050b1972aacb6c907"
+ },
+ {
+  "file": "butter_naan_6.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 6,
+  "class": "butter_naan",
+  "sha256": "aaf7e3cb7ea2058e76d77af3bd165b9c89ffce1e841a51fdf69e14dc7a740d5e"
+ },
+ {
+  "file": "butter_naan_60.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 60,
+  "class": "butter_naan",
+  "sha256": "d41e5d918e425d657b931b94ae29a7d8d473adf20c9218ce30f4766d83f79501"
+ },
+ {
+  "file": "chai_42.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 42,
+  "class": "chai",
+  "sha256": "515f352e094d177836ad835e84e819746ba6ac19ca6a017e3b5ca3ebed0c7db3"
+ },
+ {
+  "file": "chai_77.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 77,
+  "class": "chai",
+  "sha256": "6999a2e53dd9e0b332fd0914e9477696a5ce90e299a69a89d74e48d5fee0cf63"
+ },
+ {
+  "file": "chai_91.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 91,
+  "class": "chai",
+  "sha256": "8118f92ed723c896ece526f424bc11f054f3fdb571a55ff20faf68fc61632e0c"
+ },
+ {
+  "file": "chapati_15.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 15,
+  "class": "chapati",
+  "sha256": "7abb4d3fe539a5bf61378a74b9872ed1c0f2ee6af7918ba86ca27af3bd532bd8"
+ },
+ {
+  "file": "chapati_29.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 29,
+  "class": "chapati",
+  "sha256": "556d2faf439df36f53f7129abe3eba670a6542810f5d3094307de4a27b196e5e"
+ },
+ {
+  "file": "chapati_39.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 39,
+  "class": "chapati",
+  "sha256": "c52fcd024657d4931b32594c9ddbbc214599b99c2c660f3a1b704902cf7e7f9a"
+ },
+ {
+  "file": "chapati_5.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 5,
+  "class": "chapati",
+  "sha256": "7d423eaef567ce032a8d68d7e7491f41650584d22e9b2f7782ad8df66d3db929"
+ },
+ {
+  "file": "chole_bhature_23.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 23,
+  "class": "chole_bhature",
+  "sha256": "7835c88fb0a41eec055cbc6e9e71aa548e40deba5aea408896be8e0223674500"
+ },
+ {
+  "file": "chole_bhature_3.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 3,
+  "class": "chole_bhature",
+  "sha256": "e89dd35ae40d49fb7531bad18e792d233614049a64dfa3b8b458679e699fbad5"
+ },
+ {
+  "file": "chole_bhature_32.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 32,
+  "class": "chole_bhature",
+  "sha256": "0f5b33a2d07b84a5dd70115809875cb00bd451122602dec5dfa61243fdfe4ac2"
+ },
+ {
+  "file": "chole_bhature_92.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 92,
+  "class": "chole_bhature",
+  "sha256": "b8c9e6bc645644a1276f4af5674ea220e0995e0673c3256680525f9070d8a5cc"
+ },
+ {
+  "file": "dal_makhani_2.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 2,
+  "class": "dal_makhani",
+  "sha256": "822d121a960f3411781f7fef9abfa3d766a0e624f61675517932c4ccc9ec68e6"
+ },
+ {
+  "file": "dal_makhani_44.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 44,
+  "class": "dal_makhani",
+  "sha256": "0388c6b127b8de8511cc8d4043c3b222988496cd166644b958d2787c097672bf"
+ },
+ {
+  "file": "dal_makhani_84.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 84,
+  "class": "dal_makhani",
+  "sha256": "e2c00998341a825e10e2c71bb9565bec523d6739cf0416138fc5a722b7e375e8"
+ },
+ {
+  "file": "dal_makhani_88.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 88,
+  "class": "dal_makhani",
+  "sha256": "ed3d9195f24baeb2d5fc822501b5db827a38824c8c6641d7719a57676ee2c566"
+ },
+ {
+  "file": "dhokla_53.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 53,
+  "class": "dhokla",
+  "sha256": "3bcaee823807b6050645a6854c450f2224a6ead275ec30158147ce8901e9f898"
+ },
+ {
+  "file": "dhokla_67.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 67,
+  "class": "dhokla",
+  "sha256": "5c5e3eb87d40a1b6c59f4645c561d7a5ee53ec631597295e52237bcbbd618e5e"
+ },
+ {
+  "file": "dhokla_75.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 75,
+  "class": "dhokla",
+  "sha256": "2a6642e83cef00c8fdc1c6c1ddac285acc08f8a8c7731123727ee698dfcd0efd"
+ },
+ {
+  "file": "dhokla_87.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 87,
+  "class": "dhokla",
+  "sha256": "d9dd3ea9979581284b7d09ed843d5ecaf3139770a4a0c9fee0c8b8ed50dfba91"
+ },
+ {
+  "file": "food101-beignets_0.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 0,
+  "class": "beignets",
+  "sha256": "19b917e2235c90c04a6ba0423911219e2a12d9e68c2a39bb5259c382bfede3ca"
+ },
+ {
+  "file": "food101-beignets_1.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 1,
+  "class": "beignets",
+  "sha256": "cc351d8c028f7abeabeeb567ff3253e293a5f096aa6983a09d9c5b314cd120f3"
+ },
+ {
+  "file": "food101-beignets_2.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 2,
+  "class": "beignets",
+  "sha256": "7b64edf0c7cc8ffdd837a93ed0c23de0ddfc9e1266be49ffffaabb5209427d37"
+ },
+ {
+  "file": "food101-beignets_3.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 3,
+  "class": "beignets",
+  "sha256": "5e6349c0e36e10122a3ffa859d1017263500d372a3097b2ae8c0659639809524"
+ },
+ {
+  "file": "food101-crab_cakes_10750.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10750,
+  "class": "crab_cakes",
+  "sha256": "d6bddb06850a7a4e71ae473dfc13446339a71ddc04a702c67f88268d15a59df1"
+ },
+ {
+  "file": "food101-crab_cakes_10751.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10751,
+  "class": "crab_cakes",
+  "sha256": "dbda1d3b873194e0c0f23c2f1126d43e5c59b75a4bf6e4826466b29810b75de3"
+ },
+ {
+  "file": "food101-crab_cakes_10752.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10752,
+  "class": "crab_cakes",
+  "sha256": "f39d8fccdc06a0510c8f7362fce65bab4b90c705afb408b94bb7917ae5b1f03f"
+ },
+ {
+  "file": "food101-crab_cakes_10753.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10753,
+  "class": "crab_cakes",
+  "sha256": "b3cab239d2d2aefb30e93a69cafef9512f42fd39cd874dfd7f7931cf8b3c0176"
+ },
+ {
+  "file": "food101-cup_cakes_23000.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 23000,
+  "class": "cup_cakes",
+  "sha256": "5177756acf935bff835813128ca8c7fa0a37a2f7881b722695d177687ef10110"
+ },
+ {
+  "file": "food101-cup_cakes_23001.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 23001,
+  "class": "cup_cakes",
+  "sha256": "fda3dee135be3644095fd5b5dae963caa67f9415f722b7f6f3605e8bbd3ef907"
+ },
+ {
+  "file": "food101-cup_cakes_23002.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 23002,
+  "class": "cup_cakes",
+  "sha256": "4bd1008491a9152167d453c0a2564951f7a83b335c16bc780aed1ff52f5d1b1d"
+ },
+ {
+  "file": "food101-cup_cakes_23003.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 23003,
+  "class": "cup_cakes",
+  "sha256": "39734aefac8ac26e97b082da98c2051f11f2def773ae7032174cfb3d0b6d4957"
+ },
+ {
+  "file": "food101-fried_calamari_4000.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4000,
+  "class": "fried_calamari",
+  "sha256": "7aeb1f11dd4c909c21eab6cf674bb11d37c63ee2c836e468f7a357f706129927"
+ },
+ {
+  "file": "food101-fried_calamari_4001.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4001,
+  "class": "fried_calamari",
+  "sha256": "775d082609206005068fe8949ad964946d5da1effd7b2ffb1a3ce95f7504289d"
+ },
+ {
+  "file": "food101-fried_calamari_4002.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4002,
+  "class": "fried_calamari",
+  "sha256": "14e5ec4d65e07da650000b92587bab2ca7e963b1077b4a65973c18a145e3b27b"
+ },
+ {
+  "file": "food101-fried_calamari_4003.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4003,
+  "class": "fried_calamari",
+  "sha256": "1dac3bdbd51e9da8caaf36db742eea355447af3e3e0f3a5e327fb62a9e89fc9e"
+ },
+ {
+  "file": "food101-hummus_4750.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4750,
+  "class": "hummus",
+  "sha256": "67717097a4e5725a99f6a917318fb96a2f934f29a5785be2c8797fb62fe2cb12"
+ },
+ {
+  "file": "food101-hummus_4751.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4751,
+  "class": "hummus",
+  "sha256": "f945f8fd11a2427185d955aa4f480ac91c1ed2693870ef8ff2ee39bbcbc9e193"
+ },
+ {
+  "file": "food101-hummus_4752.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4752,
+  "class": "hummus",
+  "sha256": "e6f7f56766057d672d3c60c46b4d4853125ff0132ed7711b9aea9a0f8e149c63"
+ },
+ {
+  "file": "food101-hummus_4753.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 4753,
+  "class": "hummus",
+  "sha256": "99b38d66411aaf7d930b51dca2a53fa3087471eb6e0144e50f698b0b265f15a2"
+ },
+ {
+  "file": "food101-macaroni_and_cheese_24250.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 24250,
+  "class": "macaroni_and_cheese",
+  "sha256": "03bedaa7df342b054fdd52a0e871ac2d0a80d214d6bb01d2bb1cdfa544c72dbe"
+ },
+ {
+  "file": "food101-macaroni_and_cheese_24251.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 24251,
+  "class": "macaroni_and_cheese",
+  "sha256": "230c167b38a48c59a55504e90b834ca67154e4e67d88b7c7d1a67a74c0efce4f"
+ },
+ {
+  "file": "food101-macaroni_and_cheese_24252.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 24252,
+  "class": "macaroni_and_cheese",
+  "sha256": "3a989d4cc86dc095bacb46397f1f4e583eaa5cf1faf5c64b33f0d5a7f5ea28fe"
+ },
+ {
+  "file": "food101-macaroni_and_cheese_24253.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 24253,
+  "class": "macaroni_and_cheese",
+  "sha256": "e7e0cba487d01e8a5172b93265c4b626f35aca3de0a441b6d2c659867a85c907"
+ },
+ {
+  "file": "food101-oysters_12750.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 12750,
+  "class": "oysters",
+  "sha256": "fbb2c0400000af11e682c974f0c88a84fe9c7ef4cd14192127992d637b3c54ff"
+ },
+ {
+  "file": "food101-oysters_12751.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 12751,
+  "class": "oysters",
+  "sha256": "eafccf23f1c5d6d6f5a32edb34a6b4bc028817d169c8c22c0c82cd66d838b80e"
+ },
+ {
+  "file": "food101-oysters_12752.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 12752,
+  "class": "oysters",
+  "sha256": "040194f117ec69e9a2bb3de10630ab995169f6c0bc5db7589f759787eda46474"
+ },
+ {
+  "file": "food101-oysters_12753.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 12753,
+  "class": "oysters",
+  "sha256": "a55336374d332478eefcf14d91600c095a0bbbe3d438c4ac0646eb715657e825"
+ },
+ {
+  "file": "food101-pancakes_7250.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 7250,
+  "class": "pancakes",
+  "sha256": "b07ab787619469a103b5dd4130d37a22522f14d74ddab16874e9957a3801b980"
+ },
+ {
+  "file": "food101-pancakes_7251.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 7251,
+  "class": "pancakes",
+  "sha256": "66a64f4aa6d31111848f2d94b571f631a7b51f71e612814d313cbbd64410bf4a"
+ },
+ {
+  "file": "food101-pancakes_7252.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 7252,
+  "class": "pancakes",
+  "sha256": "915e877f2b78d7627a136eea9b9917052ef666dc9f8c1d8fda0b436bfa698724"
+ },
+ {
+  "file": "food101-pancakes_7253.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 7253,
+  "class": "pancakes",
+  "sha256": "e86e2b18b5243f30ee596de81be194fa88831231dadf303257eb040e07f9eba0"
+ },
+ {
+  "file": "food101-peking_duck_18750.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 18750,
+  "class": "peking_duck",
+  "sha256": "31435b175c2a24c9ba2d5846c3507130cfe19ba78c53cb2a26b164c0a181aa33"
+ },
+ {
+  "file": "food101-peking_duck_18751.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 18751,
+  "class": "peking_duck",
+  "sha256": "9efbd88892e7613aacb9a3dcb47cba85496c445b9dd22850424ecf586194d6b2"
+ },
+ {
+  "file": "food101-peking_duck_18752.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 18752,
+  "class": "peking_duck",
+  "sha256": "229dacd9f0803f28ee0aa073fed809ee69ea0c604f79ce636b1b6b66eeb179fc"
+ },
+ {
+  "file": "food101-peking_duck_18753.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 18753,
+  "class": "peking_duck",
+  "sha256": "aef9a16ad461e2021ca452ee5c269d02536305822cc25becb571b6ef6507204a"
+ },
+ {
+  "file": "food101-pizza_2500.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 2500,
+  "class": "pizza",
+  "sha256": "734646d121019d3336c4f4164585bcd5f90633aa39a624c455a907864026982c"
+ },
+ {
+  "file": "food101-pizza_2501.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 2501,
+  "class": "pizza",
+  "sha256": "9a57bfb36b5ef7d7a502082777d5eb8b5ad1551e2336c36f7429763b724ed460"
+ },
+ {
+  "file": "food101-pizza_2502.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 2502,
+  "class": "pizza",
+  "sha256": "7775fcc9d4d64983ecab080896878776d04600d7a0a8620d0650f7a57b808d3e"
+ },
+ {
+  "file": "food101-pizza_2503.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 2503,
+  "class": "pizza",
+  "sha256": "232cff6c7208b4279ac2c51cbeaf67bcefe413c874ff30348765cc7accc9942d"
+ },
+ {
+  "file": "food101-pork_chop_1500.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 1500,
+  "class": "pork_chop",
+  "sha256": "d090dca0e3d16a83d8b1db89c9e8a9562c8475866cbeb9c830a98f97afbfd9aa"
+ },
+ {
+  "file": "food101-pork_chop_1501.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 1501,
+  "class": "pork_chop",
+  "sha256": "35bc00472ff05c983657a9adbe4a1afbc1f34ef7a64e16d40883db64c1dc1b7e"
+ },
+ {
+  "file": "food101-pork_chop_1502.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 1502,
+  "class": "pork_chop",
+  "sha256": "613eda9a4fad22cc3cb0ad35d5000ad9a9941da43d30d047d87e301f1a2f8768"
+ },
+ {
+  "file": "food101-pork_chop_1503.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 1503,
+  "class": "pork_chop",
+  "sha256": "5eee1cc19b25408375a432e61e6993845a24bb6dd583a11f6395b3656dab249f"
+ },
+ {
+  "file": "food101-ravioli_22000.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 22000,
+  "class": "ravioli",
+  "sha256": "0e1ca84dfb6e18d940a2dff616ab140cb806aa115732ec5283196b8e3fc5ad92"
+ },
+ {
+  "file": "food101-ravioli_22001.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 22001,
+  "class": "ravioli",
+  "sha256": "357a259219e476d886eafa6d4a8bf7a0d7dbaa6690dff4635f52ebb6e486b024"
+ },
+ {
+  "file": "food101-ravioli_22002.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 22002,
+  "class": "ravioli",
+  "sha256": "c8a6c0a41e6c474a199de2308adc9c2b08960b69542fe0a4c2eb2d7621b08419"
+ },
+ {
+  "file": "food101-ravioli_22003.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 22003,
+  "class": "ravioli",
+  "sha256": "eb60cdee7661bc9851bb6207cadbbf2aad68459dbc6a6903948cf368e4af4384"
+ },
+ {
+  "file": "food101-seaweed_salad_10250.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10250,
+  "class": "seaweed_salad",
+  "sha256": "d373b122652d5a5ec73fc9bd5c368fed3df630ffd9bc3cc51a9396e627a5f83a"
+ },
+ {
+  "file": "food101-seaweed_salad_10251.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10251,
+  "class": "seaweed_salad",
+  "sha256": "658a920459c104cf551b5640a0122c2677db4b73f11abb1e8ab669a5a75f73bb"
+ },
+ {
+  "file": "food101-seaweed_salad_10252.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10252,
+  "class": "seaweed_salad",
+  "sha256": "b52dcff4502291c36f7ec9eeb01a32d6c911632abf28515c856c5f25e29529da"
+ },
+ {
+  "file": "food101-seaweed_salad_10253.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 10253,
+  "class": "seaweed_salad",
+  "sha256": "50e9e37e1b4d23e1ece1438fa20f6319f9def05fcbfa4895bf0b46988f3dfb10"
+ },
+ {
+  "file": "food101-spring_rolls_15750.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 15750,
+  "class": "spring_rolls",
+  "sha256": "42aa398eb1758757c8949ebedd1876d977140cbee474c02bcb55a00841f26c65"
+ },
+ {
+  "file": "food101-spring_rolls_15751.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 15751,
+  "class": "spring_rolls",
+  "sha256": "c473a46c735145986bec5e2c64c16e62e928c35d799cc675643fb6b4c4b4d04d"
+ },
+ {
+  "file": "food101-spring_rolls_15752.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 15752,
+  "class": "spring_rolls",
+  "sha256": "98d8341cdb17aa709246e24ab4d28e350bd9aaef53b687d500b35b39950cbec6"
+ },
+ {
+  "file": "food101-spring_rolls_15753.jpg",
+  "dataset": "ethz/food101",
+  "split": "validation",
+  "row": 15753,
+  "class": "spring_rolls",
+  "sha256": "fa10496f6fb885b848780e1763a6a1a2d2f49c8706ad28ca8a628543699f81ce"
+ },
+ {
+  "file": "fried_rice_14.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 14,
+  "class": "fried_rice",
+  "sha256": "7a90fe2598add9ae0496553e85e1dc1a345018494796d8583e3854a4ee16f706"
+ },
+ {
+  "file": "fried_rice_25.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 25,
+  "class": "fried_rice",
+  "sha256": "515cbf1258e0b6f8061ce77a88b0a4ef1b54b3c3543adfdd5d6b6ec82aee0747"
+ },
+ {
+  "file": "fried_rice_30.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 30,
+  "class": "fried_rice",
+  "sha256": "2e7d2ad2c0e4bcaec39da3438e266f3f82e1a5530699f63bead346abad0b44ab"
+ },
+ {
+  "file": "fried_rice_9.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 9,
+  "class": "fried_rice",
+  "sha256": "a926ca6aab4482e479c059de394a358dbca19fca41631d020f0c5a59ca693086"
+ },
+ {
+  "file": "idli_12.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 12,
+  "class": "idli",
+  "sha256": "800188e0bbcd894f60f3ad569d52163b58d02c134f8d91a2cba1ad052f2523d6"
+ },
+ {
+  "file": "idli_17.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 17,
+  "class": "idli",
+  "sha256": "c6d3c495a9272c6eeb5f6fcd5995aaac85414f12a4b04862f5c52cd436d1048e"
+ },
+ {
+  "file": "idli_50.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 50,
+  "class": "idli",
+  "sha256": "8b5e25cda9d892b3191276f3854537f7ca4d6c9b6665b013ca7cba50e48aa556"
+ },
+ {
+  "file": "idli_51.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 51,
+  "class": "idli",
+  "sha256": "40e5c1344a8e839f48d4c546e8fae8d87632883524dae974240623cd18b925de"
+ },
+ {
+  "file": "jalebi_16.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 16,
+  "class": "jalebi",
+  "sha256": "2ce1bccf3474adf1170a56737e601ed3abda914cd8c6256b45e1eb71448f683c"
+ },
+ {
+  "file": "jalebi_27.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 27,
+  "class": "jalebi",
+  "sha256": "43154dda93881a0c103cdf043ad6dd92c60debd9abf32d5fdba268ce4f908944"
+ },
+ {
+  "file": "jalebi_43.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 43,
+  "class": "jalebi",
+  "sha256": "4e9ce1e58996d469abc739074becea443357b887a9c6edcee6f4fd5eddc908f9"
+ },
+ {
+  "file": "jalebi_76.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 76,
+  "class": "jalebi",
+  "sha256": "7c9ce123246a04f92a53233844d8c72de65d2e0595c314fd099578f8a040da14"
+ },
+ {
+  "file": "kaathi_rolls_58.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 58,
+  "class": "kaathi_rolls",
+  "sha256": "fa1889f5233d6e97c9e745b39cd36a04e1b8a357c8d8b665959baaedb1914ec8"
+ },
+ {
+  "file": "kaathi_rolls_82.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 82,
+  "class": "kaathi_rolls",
+  "sha256": "ca75c772dc979126fcc8576dc7f951191751ca1fce8eec4a44b99e6550f629f0"
+ },
+ {
+  "file": "kadai_paneer_28.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 28,
+  "class": "kadai_paneer",
+  "sha256": "fd19d750de4b9128eb153510e002514fc64b7222fa303e0d9902660693c267ee"
+ },
+ {
+  "file": "kadai_paneer_36.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 36,
+  "class": "kadai_paneer",
+  "sha256": "b9abf3aa9ad4d6a8692edb036429eac7886937c5aebb3ae80822ea11810cfe4c"
+ },
+ {
+  "file": "kadai_paneer_52.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 52,
+  "class": "kadai_paneer",
+  "sha256": "51cc87d53396a66ba5a511b3c91b8d6e1139a720531d7505beb08a531df648cf"
+ },
+ {
+  "file": "kadai_paneer_57.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 57,
+  "class": "kadai_paneer",
+  "sha256": "d83c28834a605fab702346b742fc71cd9f8801e2f657cd6357c7004c74a6697f"
+ },
+ {
+  "file": "kulfi_34.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 34,
+  "class": "kulfi",
+  "sha256": "9ed0c7a5d56daf9292da794c970e71d16e2f92c9ba65dac1b6fb37e3c8472013"
+ },
+ {
+  "file": "kulfi_49.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 49,
+  "class": "kulfi",
+  "sha256": "0d378e2fbb8ec0172f51b79f71db88b5243052c078eff0a5d7e886315c693457"
+ },
+ {
+  "file": "kulfi_68.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 68,
+  "class": "kulfi",
+  "sha256": "207dd84d965655879509eeac101bc9744435c32a3ec9fcfe35137d8ae4b2773e"
+ },
+ {
+  "file": "kulfi_8.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 8,
+  "class": "kulfi",
+  "sha256": "abccd42c2598a7664a9514c4c7d6ddf5669452f9acd295e45633ee0c2f99f866"
+ },
+ {
+  "file": "masala_dosa_55.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 55,
+  "class": "masala_dosa",
+  "sha256": "16fb31f551a21230eb6bb3cd105b6cbd25d519a065cdc053ba9dc10a56a7bd2f"
+ },
+ {
+  "file": "masala_dosa_59.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 59,
+  "class": "masala_dosa",
+  "sha256": "331b3b574bde33af40537936f2e385fd26a87b0aaa2a3dbb174af729c5dea97b"
+ },
+ {
+  "file": "masala_dosa_70.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 70,
+  "class": "masala_dosa",
+  "sha256": "d4229cd2e335b6d5dfcbfcc81002de48aeb81e8e7672830c83ce883dcd3bb855"
+ },
+ {
+  "file": "masala_dosa_74.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 74,
+  "class": "masala_dosa",
+  "sha256": "c88679dcb3e240e06720b63e86b1ea094404d6b0082eae047518d2d02152679e"
+ },
+ {
+  "file": "momos_18.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 18,
+  "class": "momos",
+  "sha256": "a24e60a00b2d62cb4927485715411fe9b2ab78ee60b0b116d4ecc62d5197621f"
+ },
+ {
+  "file": "momos_41.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 41,
+  "class": "momos",
+  "sha256": "21e96978c66533e3fc6defb09f2c6412b47fbc81103cd0c0a8ee7ccb89e4b0e0"
+ },
+ {
+  "file": "momos_46.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 46,
+  "class": "momos",
+  "sha256": "418af3c8f88b9c119bbd91d3e829324e16a97a9f3b265e7519484c4d0b3da5f9"
+ },
+ {
+  "file": "momos_63.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 63,
+  "class": "momos",
+  "sha256": "d38678219103071747de0b17b17cf431661bfceb1584b125e7a25432161bdf4c"
+ },
+ {
+  "file": "paani_puri_62.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 62,
+  "class": "paani_puri",
+  "sha256": "1188ff24d70e65bb46754f357a81cebe873b4bcd879d37ca1c91c380a72d8cea"
+ },
+ {
+  "file": "pakode_0.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 0,
+  "class": "pakode",
+  "sha256": "d3e19da5cd2195aa9e0a3be24d6c5f86ba83475351bccde5743c615748be2d90"
+ },
+ {
+  "file": "pakode_1.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 1,
+  "class": "pakode",
+  "sha256": "85a327c1a739358d6a384789ce4cecf435d3156810307b848cce3f4aec5dc5f8"
+ },
+ {
+  "file": "pakode_7.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 7,
+  "class": "pakode",
+  "sha256": "5746c491e7d9c84e928e5152b4f46b7e61d70fe16e1c67e561360504aa98ca95"
+ },
+ {
+  "file": "pav_bhaji_11.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 11,
+  "class": "pav_bhaji",
+  "sha256": "d38e5056517951eb88c938252f873be169aa822ac37fa7204479d0f97cbc1b76"
+ },
+ {
+  "file": "pav_bhaji_19.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 19,
+  "class": "pav_bhaji",
+  "sha256": "898335796a16a724868e0fd3cfe3539cea2d572a065c0170cfa7e3541053e2f7"
+ },
+ {
+  "file": "pav_bhaji_22.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 22,
+  "class": "pav_bhaji",
+  "sha256": "1add6e9b077d43a43f968bf93edf6223dce0c95723f023675168875126557fae"
+ },
+ {
+  "file": "pav_bhaji_24.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 24,
+  "class": "pav_bhaji",
+  "sha256": "72054906d83210c324c7883ddf0663dab8a22e04b851a53ca4ad27360efd75a6"
+ },
+ {
+  "file": "pizza_33.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 33,
+  "class": "pizza",
+  "sha256": "634cb4f1ae7428b48eefc084975ac8b371f3b917039c52d7d4b59e29b0062e58"
+ },
+ {
+  "file": "pizza_80.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 80,
+  "class": "pizza",
+  "sha256": "9906e22a884bc3572bce9449688f99f6b78a7135ccafe49398e98b8c5b74855d"
+ },
+ {
+  "file": "samosa_20.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 20,
+  "class": "samosa",
+  "sha256": "abc9ec98296a2aabfec51f658708da20b8f033c77e6b2698b1a685d651dc634c"
+ },
+ {
+  "file": "samosa_21.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 21,
+  "class": "samosa",
+  "sha256": "7d51194c35e31e6e93f394575dd4bad3ea28242f51415504edb4f70b502f1488"
+ },
+ {
+  "file": "samosa_37.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 37,
+  "class": "samosa",
+  "sha256": "c3331ae2dcbc9d4e264faa71b1349327674cd666a3bc37be05b68286b4eadf5b"
+ },
+ {
+  "file": "samosa_38.jpg",
+  "dataset": "rajistics/indian_food_images",
+  "split": "test",
+  "row": 38,
+  "class": "samosa",
+  "sha256": "488b326d3eecbbccb5ca92c57bed4ce7a8cba795f7482255989880285882fb58"
+ }
+]
